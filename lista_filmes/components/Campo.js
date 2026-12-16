@@ -9,10 +9,8 @@ export default function Campo({ rotulo, valor, aoMudar, placeholder }) {
                 value={valor}
                 onChangeText={aoMudar}
                 placeholder={placeholder}
-                placementTextColor="#888"
+                placeholderTextColor="#888"
             />
         </View>
-    )
-}
     )
 }
