@@ -6,7 +6,7 @@ Autor: Caio Miguel Martins Alves
 
 ## O que o app faz
 
-A tela inicial mostra uma galeria horizontal com três pôsteres de destaque. Logo abaixo fica o formulário de cadastro, com título, gênero e um interruptor que indica se o filme já foi visto. Se o título ou o gênero estiver vazio ou só com espaços, o app mostra um aviso e não cadastra. Depois de salvar, os campos são limpos e o interruptor volta para desligado.
+A tela inicial mostra uma galeria horizontal com cinco pôsteres de destaque. Logo abaixo fica o formulário de cadastro, com título, gênero e um interruptor que indica se o filme já foi visto. Se o título ou o gênero estiver vazio ou só com espaços, o app mostra um aviso e não cadastra. Depois de salvar, os campos são limpos e o interruptor volta para desligado.
 
 Os filmes cadastrados aparecem numa lista, com o total no topo. Quando não há nenhum, a lista mostra uma mensagem de lista vazia. Ao tocar num filme, abre uma janela com título, gênero e situação ("Já assisti" ou "Quero assistir"). O botão Fechar volta para a lista sem apagar nada.
 
