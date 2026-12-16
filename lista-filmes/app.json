@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "lista_filmes",
-    "slug": "lista_filmes",
+    "name": "lista-filmes",
+    "slug": "lista-filmes",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
